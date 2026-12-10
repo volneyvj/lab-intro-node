@@ -1,0 +1,19 @@
+import {
+  to = segment_transformation.id-2oYu76DYtUnVxuFEleWAUGL9cAT
+  id = "2oYu76DYtUnVxuFEleWAUGL9cAT"
+}
+
+resource "segment_transformation" "id-2oYu76DYtUnVxuFEleWAUGL9cAT" {
+  destination_metadata_id = "5f7dd6d21ad74f3842b1fc47"
+  enabled                 = false
+  fql_defined_properties = [
+  ]
+  if             = "type = \"identify\" and traits.acc_gf_first_name = null and traits.acc_gf_last_name = null and traits.acc_gf_created_at = null and traits.acc_gf_login_method = null and traits.acc_gf_registration_method = null and traits.acc_hex_first_name = null and traits.acc_hex_last_name = null and traits.acc_hex_created_at = null and traits.acc_hex_login_method = null and traits.acc_hex_registration_method = null and traits.acc_rt_first_name = null and traits.acc_rt_last_name = null and traits.acc_rt_created_at = null and traits.acc_rt_login_method = null and traits.acc_rt_registration_method = null and traits.app_count_items_saved_in_last_30_days = null and traits.app_count_collections_created_in_last_30_days = null and traits.app_count_items_rated_in_last_30_days = null and traits.app_count_items_commented_in_last_30_days = null and traits.app_count_cook_mode_in_last_30_days = null and traits.app_gf_auto_renew_status = null and traits.app_gf_home_screen_preference = null and traits.app_gf_sub = null and traits.app_hex_auto_renew_status = null and traits.app_hex_home_screen_preference = null and traits.app_hex_sub = null and traits.app_rt_auto_renew_status = null and traits.app_rt_home_screen_preference = null and traits.app_rt_sub = null and traits.print_gf_auto_renew_status = null and traits.print_gf_digital_edition = null and traits.print_gf_gift_donor = null and traits.print_gf_gift_recipient = null and traits.print_gf_sub_status = null and traits.print_gf_subscriber = null and traits.print_gf_sub_customer_type = null and traits.print_gf_sub_frequency = null and traits.print_gf_sub_frequency_months = null and traits.print_gf_sub_in_trial = null and traits.print_gf_sub_price = null and traits.print_gf_sub_product_name = null and traits.print_gf_sub_renewal_date = null and traits.print_gf_sub_start_date = null and traits.print_hex_auto_renew_status = null and traits.print_hex_digital_edition = null and traits.print_hex_gift_donor = null and traits.print_hex_gift_recipient = null and traits.print_hex_sub_status = null and traits.print_hex_subscriber = null and traits.print_hex_sub_customer_type = null and traits.print_hex_sub_frequency = null and traits.print_hex_sub_frequency_months = null and traits.print_hex_sub_in_trial = null and traits.print_hex_sub_price = null and traits.print_hex_sub_product_name = null and traits.print_hex_sub_renewal_date = null and traits.print_hex_sub_start_date = null and traits.print_rt_auto_renew_status = null and traits.print_rt_digital_edition = null and traits.print_rt_gift_donor = null and traits.print_rt_gift_recipient = null and traits.print_rt_sub_status = null and traits.print_rt_subscriber = null and traits.print_rt_sub_customer_type = null and traits.print_rt_sub_frequency = null and traits.print_rt_sub_frequency_months = null and traits.print_rt_sub_in_trial = null and traits.print_rt_sub_price = null and traits.print_rt_sub_product_name = null and traits.print_rt_sub_renewal_date = null and traits.print_rt_sub_start_date = null"
+  name           = "Custom traits2"
+  new_event_name = null
+  property_renames = [
+  ]
+  property_value_transformations = [
+  ]
+  source_id = "n9zqSnWoFF2RkLbYXW3uEG"
+}
