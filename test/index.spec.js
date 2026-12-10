@@ -5,7 +5,7 @@ const SortedList = require("../index.js");
 const assert = require("assert");
 
 describe("SortedList", () => {
-  describe("Constructor", () => {
+  describe("constructor ()", () => {
     it("should have items and length properties", () => {
       const list = new SortedList();
       assert.equal(list instanceof SortedList, true);
@@ -73,13 +73,13 @@ describe("SortedList", () => {
       list = new SortedList();
     });
 
-    it("should return an EmptySortedList exception if there are no elements in the list", () => {
+    it("should throw an Empty SortedList error if there are no elements in the list", () => {
       assert.throws(
         () => {
           list.max([]);
         },
         Error,
-        "EmptySortedList"
+        "Empty SortedList"
       );
     });
 
